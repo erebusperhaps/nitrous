@@ -11,6 +11,11 @@
 - **Verified:** No executable or installer package is tracked or published. `deploy.ps1` creates a framework-dependent Windows x64 single-file publish for G's local install; it is not an end-user installer. The app requests administrator access and its first-run panel offers shortcut and startup-task choices. The existing local install was not verified against the current `main` branch.
 - **Build:** Not run; documentation-only update.
 
+## 2026-11-30 — Confirm canonical GitHub default
+
+- **Verified:** G changed the fork's default branch to `main` and wants the upstream-base `master` branch left in place.
+- **Build:** Not run; documentation-only update.
+
 ## 2026-11-30 — Rewrite the fork README landing page
 
 - **What and why:** Replaced upstream-release badges and the long generic feature guide with a landing page for G's separate `erebusperhaps/nitrous` project, focused on the Acer Nitro ANV15-41 (Ryzen 5 6600H, RTX 3050). It explains this is a personal fork based on Nitrous 0.20.0, summarizes the fork's main changes, gives source-build steps for `my-ui-clean`, and preserves upstream credit and license links. Added three clearly labeled Dashboard, GPU, and Setup Theme preview screenshots.
