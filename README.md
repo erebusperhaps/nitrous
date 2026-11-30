@@ -44,7 +44,7 @@ Available controls depend on the laptop firmware, drivers, and connected hardwar
 
 ## Build and run
 
-This fork is distributed here as source code; build the `main` branch:
+This fork is currently distributed as source code; no downloadable executable or installer has been published. Build the `main` branch:
 
 ```powershell
 git clone --branch main https://github.com/erebusperhaps/nitrous.git
@@ -54,6 +54,8 @@ dotnet build app\Nitrous.csproj -c Release
 ```
 
 Run `app\bin\Release\net10.0-windows\Nitrous.exe`. The app requests administrator access for hardware controls. Building requires the .NET 10 SDK; running requires the .NET 10 Desktop Runtime for x64.
+
+On first launch, Nitrous opens its setup panel so you can choose whether to create a Start Menu shortcut or run at Windows sign-in.
 
 ## Hardware safety
 

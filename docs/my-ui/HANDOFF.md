@@ -2,7 +2,7 @@
 
 ## Current state
 
-- Branch consolidation: `main` is the canonical working branch for `erebusperhaps/nitrous`, tracking `fork/main`. It includes the latest former `my-ui-clean` commit (`7f79cf1`, README hardware-spec cleanup). Comparison confirmed `app/` was identical between `my-ui` and `my-ui-clean`, so the redesigned dashboard/GPU/Theme pages and tray profile feature are included. The README build instructions target `main`. Remote `my-ui` and `my-ui-clean` were deleted; `master` remains the GitHub default because the default-branch setting could not be changed from this session. Set `main` as default before deleting `master` if a single public branch is desired.
+- Branch consolidation: `main` is the canonical working branch for `erebusperhaps/nitrous`, tracking `fork/main`. It includes the latest former `my-ui-clean` commit (`7f79cf1`, README hardware-spec cleanup). Comparison confirmed `app/` was identical between `my-ui` and `my-ui-clean`, so the redesigned dashboard/GPU/Theme pages and tray profile feature are included. The README build instructions target `main`. Remote `my-ui` and `my-ui-clean` were deleted; G changed the GitHub default branch to `main` and asked to leave `master` in place.
 
 - Repo: `C:\Users\Gyan\nitrous-ui`; canonical fork branch: `main`; upstream origin: `https://github.com/jeremyaliparo/nitrous.git`; personal fork remote: `https://github.com/erebusperhaps/nitrous.git`.
 - Git settings: `core.autocrlf=false`, `rerere.enabled=true`, `user.name=G`, `user.email=kgvo.99@gmail.com`. Branches checked: `master`, `my-ui`, `my-ui-backup-0.16`, and remote refs `origin/0.18.0`, `origin/0.19.0`, `origin/0.20.0`, `origin/master`.
@@ -18,6 +18,8 @@
 - Upstream 0.19 work includes one-watt PL1/PL2 controls on supported Intel/PawnIO machines; those controls are not offered on G's AMD Ryzen 6600H system.
 
 ## Verified facts
+
+- Distribution status: no `.exe`, `.msi`, `.msix`, or `.zip` is tracked in the repository, and there is no installer project. The current `deploy.ps1` is a developer deployment script for G's machine, not an end-user installer. It publishes a framework-dependent Windows x64 single-file executable; target machines need the .NET 10 Windows Desktop Runtime. The app requests administrator access, opens its first-run setup panel automatically, and lets the user choose a Start Menu shortcut and startup task; those choices are confirmed in the panel rather than silently installing themselves. A release artifact has not been published. A local exe exists under `C:\Users\Gyan\Nitrous-Install\app`, but its match to current `main` was not verified.
 
 - The README's three `assets/fork-*.png` images were copied from the documented R3 Overview, R4 GPU, and R5 Setup Theme capture set. They are preview/local capture data and do not represent a live hardware benchmark.
 - Upstream refs `origin/master` and `origin/0.20.0` matched at `a3e99479c0dc232f05f50c3bf33b4ce69b7007fd` when the 0.20 update began. Backups `my-ui-backup-0.19` and `ui-rebuild-backup-0.19` were created before fetching/rebasing. `my-ui` and `ui-rebuild` were rebased to 0.20; the UI phases were integrated by a normal merge.

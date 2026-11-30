@@ -3,8 +3,13 @@
 ## 2026-11-30 — Consolidate the customized fork on `main`
 
 - **What and why:** Made `main` the canonical local branch from the latest customized fork state. Confirmed the app source on the older `my-ui` branch matches `my-ui-clean`, including the newer redesign pages and tray profile feature. Kept the latest remote README edit and changed its clone instructions to target `main`.
-- **Remote state:** Published `main` and deleted remote `my-ui` and `my-ui-clean`; local old working-branch names were also removed. The GitHub default is still `master`, because this session could not change repository settings. Set `main` as default before deleting `master` if only one public branch is wanted.
+- **Remote state:** Published `main` and deleted remote `my-ui` and `my-ui-clean`; local old working-branch names were also removed. G later changed the GitHub default to `main` and asked to leave `master` in place.
 - **Build:** Not run; this change only updates branch guidance and project documentation.
+
+## 2026-11-30 — Clarify executable and installer status
+
+- **Verified:** No executable or installer package is tracked or published. `deploy.ps1` creates a framework-dependent Windows x64 single-file publish for G's local install; it is not an end-user installer. The app requests administrator access and its first-run panel offers shortcut and startup-task choices. The existing local install was not verified against the current `main` branch.
+- **Build:** Not run; documentation-only update.
 
 ## 2026-11-30 — Rewrite the fork README landing page
 
