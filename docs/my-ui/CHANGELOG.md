@@ -1,5 +1,12 @@
 # Nitrous `my-ui` work log
 
+## 2026-11-30 — Rewrite the fork README landing page
+
+- **What and why:** Replaced upstream-release badges and the long generic feature guide with a landing page for G's separate `erebusperhaps/nitrous` project, focused on the Acer Nitro ANV15-41 (Ryzen 5 6600H, RTX 3050). It explains this is a personal fork based on Nitrous 0.20.0, summarizes the fork's main changes, gives source-build steps for `my-ui-clean`, and preserves upstream credit and license links. Added three clearly labeled Dashboard, GPU, and Setup Theme preview screenshots.
+- **Files:** `README.md`, `assets/fork-dashboard.png`, `assets/fork-gpu.png`, `assets/fork-theme.png`, `docs/my-ui/HANDOFF.md`, this changelog.
+- **Verified:** All README image and license paths exist; the screenshots are the documented R3/R4/R5 captures and are labeled as previews/local capture data. `git diff --check` passed. No application source changed, so no build was run.
+- **Not changed:** GitHub default-branch settings. Set `my-ui-clean` as the fork's default branch if the README should be the repository's landing page.
+
 ## 2026-11-30 — R6: record the existing motion polish
 
 - **What and why:** Audited `git log` as requested. The page switch, active navigation pill, hover and press feedback, first-open reveal, Quick Profile selection, CPU burst cap, and horizontal top-nav alignment were already committed on `my-ui` (`e0907a5`, `083a64a`, `95ac888`, `479ee1f`, `b713aad`, `971e400`, `005c00f`, `a61c175`). R5 enables the missing Animations preference by default while preserving Windows motion settings. R6 adds no duplicate motion code or animation clock.
