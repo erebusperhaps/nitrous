@@ -2,7 +2,7 @@
 
 ## Current state
 
-- Branch consolidation: `main` is now the canonical working branch for `erebusperhaps/nitrous`. The latest `my-ui-clean` commit (`7f79cf1`, README hardware-spec cleanup) was included. Comparison confirmed that `app/` is identical between `my-ui` and `my-ui-clean`, so the redesigned dashboard/GPU/Theme pages and tray profile feature are already included. README build instructions now target `main`. The remote default branch and obsolete branch deletion still need to be updated on GitHub.
+- Branch consolidation: `main` is the canonical working branch for `erebusperhaps/nitrous`, tracking `fork/main`. It includes the latest former `my-ui-clean` commit (`7f79cf1`, README hardware-spec cleanup). Comparison confirmed `app/` was identical between `my-ui` and `my-ui-clean`, so the redesigned dashboard/GPU/Theme pages and tray profile feature are included. The README build instructions target `main`. Remote `my-ui` and `my-ui-clean` were deleted; `master` remains the GitHub default because the default-branch setting could not be changed from this session. Set `main` as default before deleting `master` if a single public branch is desired.
 
 - Repo: `C:\Users\Gyan\nitrous-ui`; canonical fork branch: `main`; upstream origin: `https://github.com/jeremyaliparo/nitrous.git`; personal fork remote: `https://github.com/erebusperhaps/nitrous.git`.
 - Git settings: `core.autocrlf=false`, `rerere.enabled=true`, `user.name=G`, `user.email=kgvo.99@gmail.com`. Branches checked: `master`, `my-ui`, `my-ui-backup-0.16`, and remote refs `origin/0.18.0`, `origin/0.19.0`, `origin/0.20.0`, `origin/master`.

@@ -3,7 +3,7 @@
 ## 2026-11-30 — Consolidate the customized fork on `main`
 
 - **What and why:** Made `main` the canonical local branch from the latest customized fork state. Confirmed the app source on the older `my-ui` branch matches `my-ui-clean`, including the newer redesign pages and tray profile feature. Kept the latest remote README edit and changed its clone instructions to target `main`.
-- **Remote state:** The GitHub default branch and removal of old branch names are pending; no remote branch was overwritten or deleted during this commit.
+- **Remote state:** Published `main` and deleted remote `my-ui` and `my-ui-clean`; local old working-branch names were also removed. The GitHub default is still `master`, because this session could not change repository settings. Set `main` as default before deleting `master` if only one public branch is wanted.
 - **Build:** Not run; this change only updates branch guidance and project documentation.
 
 ## 2026-11-30 — Rewrite the fork README landing page
