@@ -1,5 +1,11 @@
 # Nitrous `my-ui` work log
 
+## 2026-11-30 — Consolidate the customized fork on `main`
+
+- **What and why:** Made `main` the canonical local branch from the latest customized fork state. Confirmed the app source on the older `my-ui` branch matches `my-ui-clean`, including the newer redesign pages and tray profile feature. Kept the latest remote README edit and changed its clone instructions to target `main`.
+- **Remote state:** The GitHub default branch and removal of old branch names are pending; no remote branch was overwritten or deleted during this commit.
+- **Build:** Not run; this change only updates branch guidance and project documentation.
+
 ## 2026-11-30 — Rewrite the fork README landing page
 
 - **What and why:** Replaced upstream-release badges and the long generic feature guide with a landing page for G's separate `erebusperhaps/nitrous` project, focused on the Acer Nitro ANV15-41 (Ryzen 5 6600H, RTX 3050). It explains this is a personal fork based on Nitrous 0.20.0, summarizes the fork's main changes, gives source-build steps for `my-ui-clean`, and preserves upstream credit and license links. Added three clearly labeled Dashboard, GPU, and Setup Theme preview screenshots.

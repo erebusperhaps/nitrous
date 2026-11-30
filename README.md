@@ -44,10 +44,10 @@ Available controls depend on the laptop firmware, drivers, and connected hardwar
 
 ## Build and run
 
-This fork is distributed here as source code; build the `my-ui-clean` branch:
+This fork is distributed here as source code; build the `main` branch:
 
 ```powershell
-git clone --branch my-ui-clean https://github.com/erebusperhaps/nitrous.git
+git clone --branch main https://github.com/erebusperhaps/nitrous.git
 cd nitrous
 dotnet restore app\Nitrous.csproj
 dotnet build app\Nitrous.csproj -c Release
