@@ -18,11 +18,6 @@ Based on [Nitrous 0.20.0](https://github.com/jeremyaliparo/nitrous). This fork i
 
 This repository is my customized version of Nitrous for the Acer Nitro V 15 ANV15-41. It keeps the upstream hardware-control foundation and adds a redesigned dashboard, profile workflow, and setup experience.
 
-- **Target laptop:** Acer Nitro V 15 ANV15-41
-- **Processor:** AMD Ryzen 5 6600H
-- **Graphics:** NVIDIA GeForce RTX 3050
-- **Base version:** Nitrous 0.20.0
-- **Platform:** Windows 10 or 11, x64
 
 The interface and controls adapt to firmware capabilities. Other Acer Nitro models may work, but this fork is focused on the ANV15-41 and has not been verified across the wider model range.
 
